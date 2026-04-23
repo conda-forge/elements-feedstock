@@ -1,6 +1,6 @@
 context:
   name: "elements"
-  version: "3.20.0"
+  version: "3.22.0"
   python_min: "3.10"
 
 package:
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 4e99b59846bc80336326c9001d50c972021895fd8e4aba18874dd1106c086573
+  sha256: ff750e3675d0b690996dd7bf5d6606cf518356aa7567661a044f2c31af7352f9
 
 build:
   noarch: python
